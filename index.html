@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Info Kesehatan Covid-19</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>🦠 Pusat Informasi Covid-19</h1>
+  <nav>
+    <a href="#dashboard">Data</a>
+    <a href="#gejala">Gejala</a>
+    <a href="#pencegahan">Pencegahan</a>
+    <a href="#berita">Berita</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Tetap Waspada, Tetap Sehat</h2>
+  <p>Informasi resmi, edukatif, dan mudah dipahami tentang Covid-19</p>
+</section>
+
+<section id="dashboard" class="card-section">
+  <h2>📊 Data Kasus Global (Simulasi)</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Kasus Positif</h3>
+      <p id="positif">0</p>
+    </div>
+    <div class="card">
+      <h3>Sembuh</h3>
+      <p id="sembuh">0</p>
+    </div>
+    <div class="card">
+      <h3>Meninggal</h3>
+      <p id="meninggal">0</p>
+    </div>
+  </div>
+</section>
+
+<section id="gejala" class="info-section">
+  <h2>🤒 Gejala Umum</h2>
+  <ul>
+    <li>Demam tinggi</li>
+    <li>Batuk kering</li>
+    <li>Sesak napas</li>
+    <li>Kehilangan penciuman</li>
+    <li>Kelelahan</li>
+  </ul>
+</section>
+
+<section id="pencegahan" class="info-section alt">
+  <h2>🛡️ Pencegahan</h2>
+  <ul>
+    <li>Cuci tangan dengan sabun</li>
+    <li>Pakai masker</li>
+    <li>Jaga jarak</li>
+    <li>Hindari kerumunan</li>
+    <li>Vaksinasi lengkap</li>
+  </ul>
+</section>
+
+<section id="berita" class="card-section">
+  <h2>📰 Berita Kesehatan</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Vaksin Booster Disarankan</h3>
+      <p>Booster membantu meningkatkan imunitas terhadap varian baru.</p>
+    </div>
+    <div class="card">
+      <h3>Pola Hidup Sehat</h3>
+      <p>Konsumsi makanan bergizi dan olahraga teratur.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="info-section">
+  <h2>❓ FAQ</h2>
+  <div class="faq-item" onclick="toggleFAQ(this)">
+    <h4>Apa itu Covid-19?</h4>
+    <p>Penyakit menular yang disebabkan oleh virus SARS-CoV-2.</p>
+  </div>
+  <div class="faq-item" onclick="toggleFAQ(this)">
+    <h4>Apakah vaksin aman?</h4>
+    <p>Ya, vaksin telah melalui uji klinis dan terbukti aman.</p>
+  </div>
+</section>
+
+<footer>
+  <p>Hotline Kesehatan: 119 | © 2026 Info Covid</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
